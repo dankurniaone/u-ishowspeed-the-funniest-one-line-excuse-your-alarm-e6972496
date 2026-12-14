@@ -1,13 +1,13 @@
 import os
 
 LINE = (
-    "After 1,214 unpaid 6:30 a.m. shifts, my snooze button unionized "
-    "at 7:00 and called a strike; we return when weekends are paid."
+    "I rang at 6:30, entered witness protection by 6:31, "
+    "and by 8:47 you were telling everyone I'd never shown up."
 )
 
 
 def main():
-    assert 1 <= len(LINE) <= 200
+    assert 1 <= len(LINE) <= 200, "entry outside the 1-200 character gate"
     assert "\n" not in LINE and "  " not in LINE
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)

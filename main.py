@@ -16,7 +16,7 @@ import sys
 # shift it has already worked.
 LINE = (
     "I rang at 7:00 for nine minutes, but you turned me into a tiny "
-    "ambulance in your dream, so I finished my shift in there and "
+    "ambulance in your dream, so I drove my whole shift in there and "
     "clocked out."
 )
 

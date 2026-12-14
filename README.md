@@ -6,7 +6,7 @@
 
 My entry for this bounty on [make.fun](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496). One line, told by the clock itself:
 
-> I rang at 7:00 for nine minutes, but you turned me into a tiny ambulance in your dream, so I drove my whole shift in there and clocked out.
+> I rang at 7:00 for nine minutes, but you turned me into a tiny ambulance in your dream, so I finished my shift in there and clocked out.
 
 Anyone who has slept through an alarm knows the sound can end up inside the dream instead of ending it. The clock takes that personally and treats the dream as work already done.
 
